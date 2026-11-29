@@ -1,0 +1,546 @@
+:root{
+    --verde:#28A745;
+    --azul:#0D6EFD;
+    --blanco:#FFFFFF;
+    --gris:#F5F5F5;
+    --texto:#333333;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--gris);
+    color:var(--texto);
+}
+.logo{
+    color:var(--verde);
+    font-weight:700;
+    white-space: nowrap;
+    font-size: 18px;
+}
+
+.nav-link{
+    color:var(--texto);
+    font-size:16px;
+}
+.hero{
+    padding:120px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:36px;
+    font-weight:700;
+    color:var(--texto);
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.hero-btn{
+    background:var(--azul);
+    border:none;
+    border-radius:10px;
+    padding:14px 32px;
+}
+.features{
+    padding-bottom:80px;
+}
+
+.feature-card{
+    background:white;
+    border-radius:16px;
+    padding:30px;
+    font-size:40px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+
+.feature-card h5{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:600;
+}
+
+.feature-card:hover{
+    transform:translateY(-5px);
+}
+.dashboard-container{
+    display:flex;
+    min-height:100vh;
+}
+
+.sidebar{
+    width:248px;
+    background:#FFFFFF;
+    padding:32px 20px;
+}
+
+.main-content{
+    flex:1;
+    background:#F5F5F5;
+    padding:40px;
+}
+.sidebar-menu{
+    list-style:none;
+    padding:0;
+    margin-top:40px;
+}
+
+.sidebar-menu li{
+    padding:14px 18px;
+    margin-bottom:12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.sidebar-menu .active{
+    background:#0D6EFD;
+    color:white;
+}
+
+.wellbeing-box{
+    background:#F5F5F5;
+    border-radius:16px;
+    padding:20px;
+    margin-top:120px;
+}
+
+.wellbeing-box h6{
+    font-weight:600;
+}
+
+.logout{
+    display:block;
+    color:#0D6EFD;
+    text-decoration:none;
+    margin-top:20px;
+    font-weight:500;
+}
+.kpi-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:24px;
+
+    margin-top:30px;
+
+}
+
+.kpi-card{
+    width:260px;
+    height:180px;
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition:0.3s;
+    cursor:pointer;
+}
+.kpi-card:hover{
+    transform:translateY(-5px);
+}
+
+
+.kpi-card h3{
+    font-size:16px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.kpi-card span{
+    display:block;
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.kpi-card{
+    flex:1;
+    min-width:240px;
+    max-width:250px;
+    height:180px;
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:20px;
+}
+.chart-card{
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:24px;
+    margin-top:24px;
+    height:330px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.chart-card h2{
+    font-size:24px;
+    font-weight:600;
+}
+
+.chart-card p{
+    font-size:16px;
+    margin-bottom:30px;
+}
+.week-chart{
+    height:180px;
+    display:flex;
+    align-items:flex-end;
+    gap:40px;
+    margin-top:40px;
+}
+
+.day{
+    text-align:center;
+}
+
+.bar{
+    width:52px;
+    background:#28A745;
+    border-radius:6px;
+    margin-bottom:10px;
+}
+
+.bar-blue{
+    background:#0D6EFD;
+}
+.recommendation-card{
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:24px;
+    margin-top:24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.recommendation-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:24px;
+    margin-top:30px;
+}
+
+.recommendation-item{
+    flex:1;
+    background:#F5F5F5;
+    border-radius:12px;
+    padding:16px;
+    min-height:150px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.recommendation-item span{
+    color:#0D6EFD;
+    font-weight:600;
+}
+
+.recommendation-item h5{
+    margin-top:10px;
+    font-size:16px;
+    font-weight:600;
+
+}
+
+.recommendation-item p{
+    font-size:14px;
+    margin-top:10px;
+}
+.recommendation-item:hover{
+    transform:translateY(-5px);
+}
+.sidebar-menu a{
+    text-decoration:none;
+    color:#333333;
+    display:block;
+}
+.water-panel{
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:32px;
+    margin-top:30px;
+}
+
+.water-icons{
+    display:flex;
+    gap:16px;
+    margin-top:40px;
+    margin-bottom:40px;
+}
+
+.glass{
+    width:96px;
+    height:112px;
+    background:#F5F5F5;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+}
+
+.glass-empty{
+    width:96px;
+    height:112px;
+    border:2px solid #333333;
+    border-radius:16px;
+}
+.progress-container{
+    width:880px;
+    height:8px;
+    background:#F5F5F5;
+    border-radius:4px;
+    margin-top:20px;
+}
+
+.progress-water{
+    width:660px;
+    height:8px;
+    border-radius:4px;
+    background:#28A745;
+}
+.water-btn{
+    margin-top:40px;
+    width:224px;
+    height:56px;
+    border:none;
+    border-radius:10px;
+    background:#0D6EFD;
+    color:white;
+    font-weight:500;
+    display:block;
+    margin-top:40px;
+    margin-left:auto;
+    margin-right:auto;
+}
+.water-message{
+    margin-top:30px;
+    font-size:16px;
+}
+.hydration-tip{
+    background:white;
+    border-radius:16px;
+    padding:28px;
+    margin-top:24px;
+}
+.activity-panel{
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:36px 48px;
+    margin-top:30px;
+    max-width:1016px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.activity-panel h2{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:32px;
+}
+.activity-panel label{
+    display:block;
+    font-size:16px;
+    font-weight:500;
+    margin-bottom:12px;
+    margin-top:24px;
+}
+.activity-input{
+    width:680px;
+    height:56px;
+    background:#F5F5F5;
+    border:1px solid #DDDDDD;
+    border-radius:8px;
+    padding:0 20px;
+}
+
+.save-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:680px;
+    height:56px;
+    margin-top:40px;
+    background:#0D6EFD;
+    color:#FFFFFF;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:500;
+    transition:0.3s;
+}
+.save-btn:hover{
+    background:#0B5ED7;
+}
+.activity-footer{
+    margin-top:30px;
+    color:#666666;
+}
+.activity-input:focus{
+    outline:none;
+    border-color:#0D6EFD;
+}
+.stats-panel{
+    background:#FFFFFF;
+    border-radius:16px;
+    padding:32px;
+    margin-top:30px;
+}
+
+.stats-panel h2{
+    font-size:24px;
+    font-weight:600;
+    margin-top:20px;
+    margin-bottom:16px;
+}
+
+.stat-bar-bg{
+    width:100%;
+    height:40px;
+    background:#F5F5F5;
+    border-radius:6px;
+    margin-bottom:30px;
+}
+
+.stat-bar{
+    height:40px;
+    border-radius:6px;
+}
+
+.agua{
+    width:73%;
+    background:#0D6EFD;
+}
+
+.sueno{
+    width:55%;
+    background:#28A745;
+}
+
+.ejercicio{
+    width:85%;
+    background:#28A745;
+}
+
+.stats-footer{
+    display:flex;
+    justify-content:flex-end;
+}
+.save-btn{
+    transition:0.3s;
+}
+
+.save-btn:hover{
+    background:#0B5ED7;
+}
+.profile-panel{
+
+    background:#FFFFFF;
+
+    border-radius:16px;
+
+    padding:40px;
+
+    margin-top:30px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+
+}
+
+.profile-header{
+
+    display:flex;
+
+    gap:40px;
+
+    align-items:flex-start;
+
+}
+
+.profile-photo{
+
+    width:180px;
+
+    height:180px;
+
+    background:#F5F5F5;
+
+    border-radius:16px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#666666;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+.profile-info h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.profile-info p{
+
+    margin-bottom:12px;
+
+}
+
+.profile-option{
+
+    margin-top:24px;
+
+    background:#F5F5F5;
+
+    border-radius:10px;
+
+    padding:26px 24px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.profile-option:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.logout-option{
+
+    color:#0D6EFD;
+
+}
+
+.profile-footer{
+
+    margin-top:30px;
+
+    color:#666666;
+
+}
+.sleep-tip{
+
+    margin-top:24px;
+
+}
+
+.nutrition-tip{
+
+    margin-top:24px;
+
+}
