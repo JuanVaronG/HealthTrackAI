@@ -2274,3 +2274,283 @@ html.auth-checking {
     }
 
 }
+/* =========================================
+   CORRECCION RESPONSIVE - LANDING PAGE
+   HEALTHTRACK AI
+========================================= */
+
+/* ESTRUCTURA GENERAL */
+
+.landing-page {
+    width: 100%;
+    overflow-x: clip;
+}
+
+.landing-page *,
+.landing-page *::before,
+.landing-page *::after {
+    box-sizing: border-box;
+}
+
+/* TARJETAS DE FUNCIONALIDADES */
+
+.landing-page .features .feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    min-height: 240px;
+
+    margin: 0;
+    padding: 28px 20px;
+
+    background: #FFFFFF;
+    border-radius: 16px;
+
+    text-align: center;
+    text-decoration: none !important;
+    color: #333333 !important;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+/* CORREGIR ENLACES Y TEXTOS */
+
+.landing-page .features .feature-card,
+.landing-page .features .feature-card:link,
+.landing-page .features .feature-card:visited,
+.landing-page .features .feature-card:hover {
+    color: #333333 !important;
+    text-decoration: none !important;
+}
+
+.landing-page .features .feature-card h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #333333 !important;
+    text-decoration: none !important;
+    margin: 12px 0;
+}
+
+.landing-page .features .feature-card p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #666666 !important;
+    text-decoration: none !important;
+    margin: 0;
+}
+
+/* ICONOS */
+
+.landing-page .features .feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 64px;
+    height: 64px;
+
+    margin: 0 auto 12px;
+
+    font-size: 40px;
+    line-height: 1;
+}
+
+/* EVITAR DESBORDAMIENTO */
+
+.landing-page .features .row > div {
+    min-width: 0;
+}
+
+.landing-page .features .feature-card {
+    overflow-wrap: break-word;
+}
+
+/* BOTONES PRINCIPALES */
+
+.landing-page .hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.landing-page .hero-actions .btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 52px;
+    margin: 0;
+
+    font-size: 15px;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .landing-page .navbar .nav-link {
+        margin-left: 0;
+        padding: 12px 0;
+    }
+
+    .landing-page .features {
+        padding: 40px 0 70px;
+    }
+
+    .landing-page .features .feature-card {
+        min-height: 220px;
+    }
+
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 575px) {
+
+    /* NAVBAR */
+
+    .landing-page .navbar {
+        padding: 12px 0;
+    }
+
+    .landing-page .navbar-brand {
+        font-size: 20px;
+    }
+
+    /* HERO */
+
+    .landing-page .hero {
+        padding: 65px 16px 45px;
+    }
+
+    .landing-page .hero h1 {
+        font-size: 28px;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .landing-page .hero p {
+        font-size: 15px;
+        line-height: 1.7;
+        margin-bottom: 26px;
+    }
+
+    .landing-page .hero-badge {
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+    /* BOTONES */
+
+    .landing-page .hero-actions {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .landing-page .hero-actions .btn {
+        width: 100%;
+        max-width: 320px;
+        min-height: 52px;
+    }
+
+    /* FUNCIONALIDADES */
+
+    .landing-page .features {
+        padding: 35px 0 60px;
+    }
+
+    .landing-page .feature-title {
+        font-size: 24px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+    }
+
+    .landing-page .feature-description {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 28px;
+    }
+
+    /* UNA TARJETA POR FILA */
+
+    .landing-page .features .row {
+        row-gap: 20px;
+    }
+
+    .landing-page .features .row > div {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .landing-page .features .feature-card {
+        min-height: 190px;
+        padding: 24px 20px;
+    }
+
+    .landing-page .features .feature-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 36px;
+    }
+
+    .landing-page .features .feature-card h3 {
+        font-size: 18px;
+    }
+
+    .landing-page .features .feature-card p {
+        font-size: 14px;
+        max-width: 280px;
+    }
+
+    /* NOSOTROS */
+
+    .landing-page .about-section {
+        padding: 20px 0 60px;
+    }
+
+    .landing-page .about-card {
+        padding: 28px 20px;
+    }
+
+    .landing-page .about-card h2 {
+        font-size: 24px;
+    }
+
+    .landing-page .about-card p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+}
+
+/* ACCESIBILIDAD */
+
+.landing-page a:focus-visible {
+    outline: 3px solid #28A745;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .landing-page .feature-card {
+        transition: none;
+    }
+
+}
