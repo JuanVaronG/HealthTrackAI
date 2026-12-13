@@ -1,12 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Estadísticas - HealthTrack AI</title>
 
@@ -16,144 +12,170 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <link rel="stylesheet"
-          href="../css/style.css">
-
+    <link rel="stylesheet" href="../css/style.css">
+    <script type="module" src="../js/auth-guard.js"></script>
 </head>
 
 <body>
 
-    <div class="dashboard-container">
+<div class="dashboard-container">
 
-        <aside class="sidebar">
+    <aside class="sidebar">
 
-            <h3 class="logo">
-                <a href="../index.html">
-                    HealthTrack AI
+        <h3 class="logo">
+            <a href="../index.html">HealthTrack AI</a>
+        </h3>
+
+        <ul class="sidebar-menu">
+
+            <li>
+                <a href="dashboard.html">Dashboard</a>
+            </li>
+
+            <li>
+                <a href="hidratacion.html">💧 Agua</a>
+            </li>
+
+            <li>
+                <a href="sueno.html">🌙 Sueño</a>
+            </li>
+
+            <li>
+                <a href="ejercicio.html">🏃 Ejercicio</a>
+            </li>
+
+            <li>
+                <a href="alimentacion.html">🍎 Alimentación</a>
+            </li>
+
+            <li class="active">
+                <a href="estadisticas.html" aria-current="page">
+                    📊 Estadísticas
                 </a>
-            </h3>
+            </li>
+
+            <li>
+                <a href="perfil.html">👤 Perfil</a>
+            </li>
+
+        </ul>
+
+        <div class="wellbeing-box">
+            <h6>Un hábito a la vez</h6>
+            <p>Cada pequeño paso cuenta para tu bienestar.</p>
+        </div>
+
+        <a href="login.html"
+           class="logout"
+           data-logout>
+            Cerrar sesión
+        </a>
 
 
-            <ul class="sidebar-menu">
+    </aside>
 
-                <li>
-                    <a href="dashboard.html">
-                        Dashboard
-                    </a>
-                </li>
+    <main class="main-content">
 
-                <li>
-                    <a href="hidratacion.html">
-                        💧 Agua
-                    </a>
-                </li>
+        <h1>Estadísticas Generales</h1>
 
-                <li>
-                    <a href="#">
-                        🌙 Sueño
-                    </a>
-                </li>
+        <p>
+            Consulta los últimos registros de tus hábitos saludables.
+        </p>
 
-                <li>
-                    <a href="ejercicio.html">
-                        🏃 Ejercicio
-                    </a>
-                </li>
+        <!-- HIDRATACIÓN -->
+        <section class="stat-card">
 
-                <li>
-                    <a href="alimentacion.html">
-                        🍎 Alimentación
-                    </a>
-                </li>
+            <h2>💧 Hidratación</h2>
 
-                <li class="active">
-                    <a href="estadisticas.html">
-                        📊 Estadísticas
-                    </a>
-                </li>
-
-                <li>
-                    <a href="perfil.html">
-                        👤 Perfil
-                    </a>
-                </li>
-
-            </ul>
-
-            <div class="wellbeing-box">
-
-                <h6>
-                    Un hábito a la vez
-                </h6>
-
-                <p>
-                    Cada pequeño paso cuenta para tu bienestar.
-                </p>
-
-            </div>
-
-            <a href="#"
-               class="logout">
-
-                Cerrar sesión
-
-            </a>
-
-        </aside>
-
-        <main class="main-content">
-
-            <h1>
-                Estadísticas Generales
-            </h1>
-
-            <p>
-                Un vistazo al progreso de tus hábitos saludables.
+            <p id="stat-water-text">
+                Consultando registro...
             </p>
 
-            <div class="stats-panel">
+            <div class="stat-bar-bg"
+                 role="progressbar"
+                 id="water-progress"
+                 aria-label="Progreso de hidratación"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
 
-                <h2>
-                    Gráfico Agua
-                </h2>
-
-                <div class="stat-bar-bg">
-                    <div class="stat-bar agua"></div>
-                </div>
-
-                <h2>
-                    Gráfico Sueño
-                </h2>
-
-                <div class="stat-bar-bg">
-                    <div class="stat-bar sueno"></div>
-                </div>
-
-                <h2>
-                    Gráfico Ejercicio
-                </h2>
-
-                <div class="stat-bar-bg">
-                    <div class="stat-bar ejercicio"></div>
-                </div>
+                <div class="stat-fill stat-blue"
+                     id="stat-water-bar"></div>
 
             </div>
 
-            <div class="stats-footer">
+        </section>
 
-                <a href="perfil.html"
-                   class="save-btn">
+        <!-- SUEÑO -->
+        <section class="stat-card">
 
-                    Ver Perfil
+            <h2>🌙 Sueño</h2>
 
-                </a>
+            <p id="stat-sleep-text">
+                Consultando registro...
+            </p>
 
+            <div class="stat-bar-bg">
+                <div class="stat-fill stat-green"
+                     id="stat-sleep-bar"></div>
             </div>
 
-        </main>
+            <p class="stat-note">
+                Referencia visual configurable: 8 horas.
+                No representa una evaluación médica.
+            </p>
 
-    </div>
+        </section>
+
+        <!-- EJERCICIO -->
+        <section class="stat-card">
+
+            <h2>🏃 Ejercicio</h2>
+
+            <p id="stat-exercise-text">
+                Consultando registro...
+            </p>
+
+            <div class="stat-bar-bg">
+                <div class="stat-fill stat-green"
+                     id="stat-exercise-bar"></div>
+            </div>
+
+            <p class="stat-note">
+                Escala ilustrativa: 60 minutos.
+                No representa una meta personalizada.
+            </p>
+
+        </section>
+
+        <!-- ALIMENTACIÓN -->
+        <section class="stat-card">
+
+            <h2>🍎 Alimentación</h2>
+
+            <p id="stat-food-text">
+                Consultando registro...
+            </p>
+
+            <div class="stat-food-info" id="stat-food-detail">
+                Sin información registrada.
+            </div>
+
+        </section>
+
+        <div class="stats-footer">
+
+            <a href="perfil.html" class="stats-profile-btn">
+                Ver Perfil
+            </a>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="../js/estadisticas.js"></script>
 
 </body>
-
 </html>
